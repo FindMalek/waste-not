@@ -1,3 +1,5 @@
+import { Analytics } from "@/components/layout/analytics"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import "@/styles/globals.css"
@@ -18,6 +20,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <main className="flex-1">{children}</main>
             <SiteFooter />
           </div>
+          <Analytics />
+          <Glitchtip />
       </body>
     </html>
   )
